@@ -1,0 +1,12 @@
+PICACOMPRAS 1.1 — INSTALAÇÃO NO MOTOROLA
+
+IMPORTANTE: Esta pasta é uma PWA pronta a publicar, mas abrir index.html diretamente das Transferências NÃO instala a PWA. É necessário alojar estes ficheiros num endereço HTTPS (por exemplo, GitHub Pages ou Netlify).
+
+1. Publicar todos os ficheiros desta pasta no mesmo endereço HTTPS.
+2. Abrir esse endereço no Chrome do Motorola.
+3. No menu ⋮ do Chrome escolher "Instalar aplicação" ou "Adicionar ao ecrã inicial".
+4. Abrir o PicaCompras pelo novo ícone. Depois da primeira abertura online, deverá funcionar offline.
+5. Os dados do HTML anterior NÃO passam automaticamente para a PWA, porque o armazenamento pertence a outra origem. No HTML antigo, ir a Histórico > Segurança dos dados > Exportar cópia. Na PWA instalada, ir a Histórico > Segurança dos dados > Restaurar cópia e escolher o JSON.
+6. Testar fechando e reabrindo a aplicação e depois com modo avião. Guardar sempre uma cópia de segurança.
+
+Não colocar os ficheiros numa pasta pública com dados pessoais; o catálogo e histórico ficam no dispositivo.
